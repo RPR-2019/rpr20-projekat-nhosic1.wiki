@@ -1,0 +1,25 @@
+1. Da li je aplikacija namijenjena za upotrebu radniku ili poslodavcu?
+2. U kojem formatu treba biti evidentirano vrijeme?
+3. Na kojem jeziku treba biti sadržaj aplikacije?
+4. Koje je radno vrijeme u firmi i da li postoje predviđene pauze?
+
+U slučaju da je korisnik aplikacije radnik:
+5. Da li radnik mora imati pristupnu šifru? Ako da, koji je format šifre i treba li imati mogućnost da je promijeni?
+6. Koja je dužnost radnika u smislu prijavljivanja svog rada u jednom danu?
+7. Da li je bitno da radnik naglasi koju vrstu posla radi u određenom momentu? Ako da, koje vrste posla postoje?
+8. Šta je radnik dužan uraditi u slučaju izostanka sa posla? Pod izostankom se misli na kašnjenje, prijevremeni izlazak, privremeni izlazak ili nedolazak na posao uopšte.
+9. Postoje li okolnosti pod kojima je izostanak opravdan i bez posljedica?
+10. Da li radnik može nadoknaditi izostanak prekovremenim radom ili na neki drugi način?
+11. Da li radnik treba imati mogućnost pregleda svojih prošlih izostanaka sa posla i informaciju o količini vremena koju mora nadoknaditi?
+12. Da li radnik treba dobiti obavijest o neradnom danu? Ako da, koji su neradni dani u firmi?
+13. Da li radnik treba dobijati neku drugu vrstu obavijesti?
+14. Koje dodatne mogućnosti treba imati radnik?
+
+U slučaju da je korisnik aplikacije poslodavac:
+15. Da li poslodavac treba imati pristupnu šifru? Ako da, koji je format šifre i treba li imati mogućnost da je promijeni?
+16. Koje informacije o radniku se trebaju pohranjivati u aplikaciji?
+17. Da li poslodavac treba imati mogućnost kreiranja izvještaja o radnom vremenu radnika? Ako da, šta taj izvještaj treba sadržavati i za koji vremenski period treba da važi?
+18. Da li poslodavac treba moći dodavati i brisati radnike u aplikaciji?
+19. Da li poslodavac treba dobijati određene obavijesti?
+20. Koje dodatne mogućnosti treba imati poslodavac?
+
